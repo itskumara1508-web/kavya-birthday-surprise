@@ -1,0 +1,195 @@
+[
+  {
+    "id": "0BB46418-0C7D-4A95-B6D6-999696D6576F",
+    "originalName": "0BB46418-0C7D-4A95-B6D6-999696D6576F.mov",
+    "src": "media/web/0BB46418-0C7D-4A95-B6D6-999696D6576F.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 4.77,
+    "hasAudio": false
+  },
+  {
+    "id": "26F778C1-C715-4FFA-8283-2D994F465BBB",
+    "originalName": "26F778C1-C715-4FFA-8283-2D994F465BBB.mp4",
+    "src": "media/web/26F778C1-C715-4FFA-8283-2D994F465BBB.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 9.97,
+    "hasAudio": true
+  },
+  {
+    "id": "324F25D3-6900-4629-A9F8-2C215F78B5E3",
+    "originalName": "324F25D3-6900-4629-A9F8-2C215F78B5E3.mp4",
+    "src": "media/web/324F25D3-6900-4629-A9F8-2C215F78B5E3.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 0.84,
+    "hasAudio": true
+  },
+  {
+    "id": "3A3F3C5B-D600-40E5-9E82-5C01F5515BBD",
+    "originalName": "3A3F3C5B-D600-40E5-9E82-5C01F5515BBD.mp4",
+    "src": "media/web/3A3F3C5B-D600-40E5-9E82-5C01F5515BBD.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 9.97,
+    "hasAudio": true
+  },
+  {
+    "id": "4B0EF93F-FA6A-42B0-B5E8-CE1F6DF2325C",
+    "originalName": "4B0EF93F-FA6A-42B0-B5E8-CE1F6DF2325C.mp4",
+    "src": "media/web/4B0EF93F-FA6A-42B0-B5E8-CE1F6DF2325C.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 6.2,
+    "hasAudio": true
+  },
+  {
+    "id": "4F30E2DB-8BBE-489C-BD9D-A51C5F4D2B0B",
+    "originalName": "4F30E2DB-8BBE-489C-BD9D-A51C5F4D2B0B.mov",
+    "src": "media/web/4F30E2DB-8BBE-489C-BD9D-A51C5F4D2B0B.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 1.24,
+    "hasAudio": false
+  },
+  {
+    "id": "8301AE4F-7833-476A-9AE2-997F17ED9B9E",
+    "originalName": "8301AE4F-7833-476A-9AE2-997F17ED9B9E.mp4",
+    "src": "media/web/8301AE4F-7833-476A-9AE2-997F17ED9B9E.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 4.61,
+    "hasAudio": false
+  },
+  {
+    "id": "8D11E308-1B12-4359-B97C-5A3537BB21FF",
+    "originalName": "8D11E308-1B12-4359-B97C-5A3537BB21FF.mov",
+    "src": "media/web/8D11E308-1B12-4359-B97C-5A3537BB21FF.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 3.7,
+    "hasAudio": true
+  },
+  {
+    "id": "9F9610D6-412A-4962-AA52-CB77DBB37EB4",
+    "originalName": "9F9610D6-412A-4962-AA52-CB77DBB37EB4.mp4",
+    "src": "media/web/9F9610D6-412A-4962-AA52-CB77DBB37EB4.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 6.44,
+    "hasAudio": true
+  },
+  {
+    "id": "B6828514-C1B9-4CFD-878F-F76B9DCCA92D",
+    "originalName": "B6828514-C1B9-4CFD-878F-F76B9DCCA92D.mp4",
+    "src": "media/web/B6828514-C1B9-4CFD-878F-F76B9DCCA92D.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 1.6,
+    "hasAudio": false
+  },
+  {
+    "id": "CE3065CC-AB75-4F35-9F53-6E034AB3602A",
+    "originalName": "CE3065CC-AB75-4F35-9F53-6E034AB3602A.mp4",
+    "src": "media/web/CE3065CC-AB75-4F35-9F53-6E034AB3602A.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 16.77,
+    "hasAudio": true
+  },
+  {
+    "id": "E541416E-FE79-4ADC-B149-06DEBE74809B",
+    "originalName": "E541416E-FE79-4ADC-B149-06DEBE74809B.mov",
+    "src": "media/web/E541416E-FE79-4ADC-B149-06DEBE74809B.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 9.97,
+    "hasAudio": false
+  },
+  {
+    "id": "FEC8C3D3-1EE0-45F5-B95A-438C98769022",
+    "originalName": "FEC8C3D3-1EE0-45F5-B95A-438C98769022.mov",
+    "src": "media/web/FEC8C3D3-1EE0-45F5-B95A-438C98769022.mp4",
+    "type": "video",
+    "width": 480,
+    "height": 854,
+    "duration": 11.47,
+    "hasAudio": true
+  },
+  {
+    "id": "IMG-20250926-WA0098",
+    "originalName": "IMG-20250926-WA0098.jpeg",
+    "src": "media/web/IMG-20250926-WA0098.jpg",
+    "type": "image",
+    "width": 900,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "IMG-20250927-WA0434",
+    "originalName": "IMG-20250927-WA0434.jpeg",
+    "src": "media/web/IMG-20250927-WA0434.jpg",
+    "type": "image",
+    "width": 900,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "IMG-20250927-WA0435",
+    "originalName": "IMG-20250927-WA0435.jpeg",
+    "src": "media/web/IMG-20250927-WA0435.jpg",
+    "type": "image",
+    "width": 1119,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "c193018c-7a12-41f3-87b6-527981acca10",
+    "originalName": "c193018c-7a12-41f3-87b6-527981acca10.jpeg",
+    "src": "media/web/c193018c-7a12-41f3-87b6-527981acca10.jpg",
+    "type": "image",
+    "width": 1600,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "cd533342-fe30-46c3-911f-4970cf7c02e0",
+    "originalName": "cd533342-fe30-46c3-911f-4970cf7c02e0.jpeg",
+    "src": "media/web/cd533342-fe30-46c3-911f-4970cf7c02e0.jpg",
+    "type": "image",
+    "width": 900,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "cdeebff3-e5b2-4fe2-9fe3-7da8519a0282",
+    "originalName": "cdeebff3-e5b2-4fe2-9fe3-7da8519a0282.jpeg",
+    "src": "media/web/cdeebff3-e5b2-4fe2-9fe3-7da8519a0282.jpg",
+    "type": "image",
+    "width": 900,
+    "height": 1600,
+    "orientation": 1
+  },
+  {
+    "id": "e9942114-cb2d-473a-9b4f-5f4661817859",
+    "originalName": "e9942114-cb2d-473a-9b4f-5f4661817859.jpeg",
+    "src": "media/web/e9942114-cb2d-473a-9b4f-5f4661817859.jpg",
+    "type": "image",
+    "width": 1600,
+    "height": 1200,
+    "orientation": 1
+  }
+]
